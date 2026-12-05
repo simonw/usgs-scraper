@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796490017000,
+    "generated": 1796493632000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
     "title": "USGS Magnitude 2.5+ Earthquakes, Past Day",
     "status": 200,
     "api": "2.8.2",
-    "count": 45
+    "count": 49
   },
   "features": [
     {
@@ -15,22 +15,22 @@
         "mag": 2.83,
         "place": "10 km WSW of Manhattan Beach, CA",
         "time": 1796489458050,
-        "updated": 1796489901749,
+        "updated": 1796492444819,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585872",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41585872.geojson",
-        "felt": 10,
-        "cdi": 3.4,
+        "felt": 58,
+        "cdi": 3.7,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 127,
+        "sig": 145,
         "net": "ci",
         "code": "41585872",
         "ids": ",ci41585872,",
         "sources": ",ci,",
-        "types": ",dyfi,nearby-cities,origin,phase-data,scitech-link,",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
         "nst": 104,
         "dmin": 0.1249,
         "rms": 0.26,
@@ -55,17 +55,17 @@
         "mag": 3.27,
         "place": "9 km WSW of Manhattan Beach, CA",
         "time": 1796483779880,
-        "updated": 1796489721813,
+        "updated": 1796492209600,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585784",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41585784.geojson",
-        "felt": 456,
+        "felt": 479,
         "cdi": 2.8,
         "mmi": 3.093,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 292,
+        "sig": 299,
         "net": "ci",
         "code": "41585784",
         "ids": ",ci41585784,",
@@ -92,10 +92,50 @@
     {
       "type": "Feature",
       "properties": {
+        "mag": 4,
+        "place": "280 km ESE of Attu Station, Alaska",
+        "time": 1796481474449,
+        "updated": 1796491238153,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybkrub",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybkrub.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.782,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026ybkrub",
+        "ids": ",aka2026ybkrub,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 30,
+        "dmin": 1.1,
+        "rms": 0.9,
+        "gap": 199,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 280 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.883,
+          51.735,
+          1.4
+        ]
+      },
+      "id": "aka2026ybkrub"
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "mag": 2.58,
         "place": "8 km E of Pāhala, Hawaii",
         "time": 1796480459380,
-        "updated": 1796480665770,
+        "updated": 1796491663040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75080572",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/hv75080572.geojson",
@@ -108,8 +148,8 @@
         "sig": 102,
         "net": "hv",
         "code": "75080572",
-        "ids": ",hv75080572,",
-        "sources": ",hv,",
+        "ids": ",us6000ufxd,hv75080572,",
+        "sources": ",us,hv,",
         "types": ",origin,phase-data,",
         "nst": 46,
         "dmin": 0.03932,
@@ -132,10 +172,50 @@
     {
       "type": "Feature",
       "properties": {
+        "mag": 3,
+        "place": "272 km WSW of Adak, Alaska",
+        "time": 1796479006230,
+        "updated": 1796491946040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy9",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufy9.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 138,
+        "net": "us",
+        "code": "6000ufy9",
+        "ids": ",aka2026ybjhyu,us6000ufy9,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,",
+        "nst": 26,
+        "dmin": 0.136,
+        "rms": 0.68,
+        "gap": 154,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 3.0 - 272 km WSW of Adak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.4851,
+          51.4487,
+          64.021
+        ]
+      },
+      "id": "us6000ufy9"
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "mag": 4.9,
-        "place": "108 km SE of Ozernovskiy, Russia",
-        "time": 1796478960099,
-        "updated": 1796480309040,
+        "place": "96 km SE of Ozernovskiy, Russia",
+        "time": 1796478959572,
+        "updated": 1796490444040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufxa.geojson",
@@ -151,20 +231,20 @@
         "ids": ",us6000ufxa,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 52,
-        "dmin": 2.239,
-        "rms": 0.75,
-        "gap": 124,
+        "nst": 142,
+        "dmin": 2.156,
+        "rms": 0.65,
+        "gap": 78,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.9 - 108 km SE of Ozernovskiy, Russia"
+        "title": "M 4.9 - 96 km SE of Ozernovskiy, Russia"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          157.6904,
-          50.8727,
-          62.69
+          157.5846,
+          50.957,
+          56.238
         ]
       },
       "id": "us6000ufxa"
@@ -252,6 +332,46 @@
     {
       "type": "Feature",
       "properties": {
+        "mag": 3.8,
+        "place": "267 km ESE of Attu Station, Alaska",
+        "time": 1796475593452,
+        "updated": 1796490828678,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybhkqe",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybhkqe.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.08,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 222,
+        "net": "ak",
+        "code": "a2026ybhkqe",
+        "ids": ",aka2026ybhkqe,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 24,
+        "dmin": 1.2,
+        "rms": 0.7,
+        "gap": 202,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 3.8 - 267 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.661,
+          51.741,
+          1.7
+        ]
+      },
+      "id": "aka2026ybhkqe"
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "mag": 4.6,
         "place": "55 km NNE of Tocopilla, Chile",
         "time": 1796474815631,
@@ -288,6 +408,46 @@
         ]
       },
       "id": "us6000ufx5"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 3.7,
+        "place": "236 km WSW of Adak, Alaska",
+        "time": 1796474112526,
+        "updated": 1796490609556,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybgoxv",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ybgoxv.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.861,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 211,
+        "net": "ak",
+        "code": "a2026ybgoxv",
+        "ids": ",aka2026ybgoxv,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 37,
+        "dmin": 0.5,
+        "rms": 0.6,
+        "gap": 175,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 3.7 - 236 km WSW of Adak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -179.986,
+          51.472,
+          1.1
+        ]
+      },
+      "id": "aka2026ybgoxv"
     },
     {
       "type": "Feature",
@@ -1495,11 +1655,11 @@
         "mag": 3.2,
         "place": "40 km SSW of Covenant Life, Alaska",
         "time": 1796425855914,
-        "updated": 1796448321376,
+        "updated": 1796493058928,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yaftsd",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yaftsd.geojson",
-        "felt": 2,
+        "felt": 3,
         "cdi": 2.2,
         "mmi": null,
         "alert": null,
