@@ -1,21 +1,101 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797080380000,
+    "generated": 1797084001000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
     "title": "USGS Magnitude 2.5+ Earthquakes, Past Day",
     "status": 200,
     "api": "2.8.2",
-    "count": 40
+    "count": 41
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "Reykjanes Ridge",
+        "time": 1797080949689,
+        "updated": 1797081892040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ur.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u5ur",
+        "ids": ",us7000u5ur,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 67,
+        "dmin": 7.369,
+        "rms": 0.69,
+        "gap": 46,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.1 - Reykjanes Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -30.9467,
+          58.9597,
+          10
+        ]
+      },
+      "id": "us7000u5ur"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.68,
+        "place": "47 km W of Petrolia, CA",
+        "time": 1797080819290,
+        "updated": 1797080906094,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477301",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477301.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 110,
+        "net": "nc",
+        "code": "75477301",
+        "ids": ",nc75477301,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 27,
+        "dmin": 0.3801,
+        "rms": 0.26,
+        "gap": 250,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.7 - 47 km W of Petrolia, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.835334777832,
+          40.3385009765625,
+          18.9899997711182
+        ]
+      },
+      "id": "nc75477301"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 2.5,
         "place": "53 km E of Pedro Bay, Alaska",
         "time": 1797079128559,
-        "updated": 1797079319904,
+        "updated": 1797081138040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yoevzz",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yoevzz.geojson",
@@ -28,8 +108,8 @@
         "sig": 96,
         "net": "ak",
         "code": "a2026yoevzz",
-        "ids": ",aka2026yoevzz,",
-        "sources": ",ak,",
+        "ids": ",us7000u5um,aka2026yoevzz,",
+        "sources": ",us,ak,",
         "types": ",origin,phase-data,",
         "nst": 79,
         "dmin": 0.1,
@@ -95,7 +175,7 @@
         "mag": 5.4,
         "place": "199 km NW of Tobelo, Indonesia",
         "time": 1797074440920,
-        "updated": 1797075850474,
+        "updated": 1797081938673,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ua.geojson",
@@ -1568,53 +1648,13 @@
         ]
       },
       "id": "aka2026ymmyyo"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.1,
-        "place": "238 km W of Adak, Alaska",
-        "time": 1796995200264,
-        "updated": 1797060602053,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5lg.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 6.337,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 1,
-        "sig": 400,
-        "net": "us",
-        "code": "7000u5lg",
-        "ids": ",us7000u5lg,attpvudc,aka2026ymkfdh,",
-        "sources": ",us,at,ak,",
-        "types": ",event-sequence,impact-link,oaf,origin,phase-data,shakemap,",
-        "nst": 66,
-        "dmin": 0.428,
-        "rms": 0.91,
-        "gap": 64,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 5.1 - 238 km W of Adak, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          179.9356,
-          51.6345,
-          10
-        ]
-      },
-      "id": "us7000u5lg"
     }
   ],
   "bbox": [
     -177.1658,
     -37.1473,
     -1.95,
-    179.9356,
+    177.198,
     69.531,
     229.032
   ]
