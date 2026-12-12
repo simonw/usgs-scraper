@@ -1,35 +1,75 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797112778000,
+    "generated": 1797116396000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
     "title": "USGS Magnitude 2.5+ Earthquakes, Past Day",
     "status": 200,
     "api": "2.8.2",
-    "count": 55
+    "count": 53
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.3,
+        "place": "south of the Fiji Islands",
+        "time": 1797112323000,
+        "updated": 1797113004040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ws.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 432,
+        "net": "us",
+        "code": "7000u5ws",
+        "ids": ",us7000u5ws,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 30,
+        "dmin": 4.409,
+        "rms": 0.91,
+        "gap": 94,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.3 - south of the Fiji Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.7949,
+          -25.3125,
+          513.848
+        ]
+      },
+      "id": "us7000u5ws"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 2.9,
         "place": "14 km NNW of Lee Vining, CA",
         "time": 1797112142500,
-        "updated": 1797112749698,
+        "updated": 1797115896085,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477451",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477451.geojson",
-        "felt": 3,
-        "cdi": 2.7,
+        "felt": 7,
+        "cdi": 2.9,
         "mmi": null,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 130,
+        "sig": 131,
         "net": "nc",
         "code": "75477451",
-        "ids": ",nc75477451,nn00928164,",
-        "sources": ",nc,nn,",
+        "ids": ",nc75477451,nn00928164,us7000u5wr,",
+        "sources": ",nc,nn,us,",
         "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,",
         "nst": 68,
         "dmin": 0.3644,
@@ -2088,133 +2128,13 @@
         ]
       },
       "id": "us7000u5rf"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.5,
-        "place": "234 km WSW of Adak, Alaska",
-        "time": 1797029957788,
-        "updated": 1797088129206,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yndnlf",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yndnlf.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 3.55,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 188,
-        "net": "ak",
-        "code": "a2026yndnlf",
-        "ids": ",aka2026yndnlf,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,shakemap,",
-        "nst": 20,
-        "dmin": 0.5,
-        "rms": 0.6,
-        "gap": 171,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.5 - 234 km WSW of Adak, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -179.966,
-          51.493,
-          0.8
-        ]
-      },
-      "id": "aka2026yndnlf"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.6,
-        "place": "60 km S of Glacier View, Alaska",
-        "time": 1797028882369,
-        "updated": 1797030417040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yncxwu",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yncxwu.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 104,
-        "net": "ak",
-        "code": "a2026yncxwu",
-        "ids": ",us7000u5r1,aka2026yncxwu,",
-        "sources": ",us,ak,",
-        "types": ",origin,phase-data,",
-        "nst": 75,
-        "dmin": 0.3,
-        "rms": 0.8,
-        "gap": 74,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.6 - 60 km S of Glacier View, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -147.54,
-          61.27,
-          24.2
-        ]
-      },
-      "id": "aka2026yncxwu"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.4,
-        "place": "235 km W of Adak, Alaska",
-        "time": 1797028096707,
-        "updated": 1797088270515,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yncmnr",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yncmnr.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 178,
-        "net": "ak",
-        "code": "a2026yncmnr",
-        "ids": ",aka2026yncmnr,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 14,
-        "dmin": 0.4,
-        "rms": 0.7,
-        "gap": 168,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.4 - 235 km W of Adak, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -179.986,
-          51.509,
-          5.4
-        ]
-      },
-      "id": "aka2026yncmnr"
     }
   ],
   "bbox": [
-    -179.986,
+    -177.9017,
     -59.016,
     0,
-    155.1248,
+    179.7949,
     69.531,
     527.065
   ]
