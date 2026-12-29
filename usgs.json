@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798574417000,
+    "generated": 1798578012000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
     "title": "USGS Magnitude 2.5+ Earthquakes, Past Day",
     "status": 200,
     "api": "2.8.2",
-    "count": 32
+    "count": 33
   },
   "features": [
     {
@@ -15,7 +15,7 @@
         "mag": 2.45,
         "place": "11 km NNW of Hollister, CA",
         "time": 1798573647160,
-        "updated": 1798573926150,
+        "updated": 1798575436855,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485551",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75485551.geojson",
@@ -30,7 +30,7 @@
         "code": "75485551",
         "ids": ",nc75485551,",
         "sources": ",nc,",
-        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
         "nst": 38,
         "dmin": 0.0747,
         "rms": 0.11,
@@ -48,6 +48,46 @@
         ]
       },
       "id": "nc75485551"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "south of the Fiji Islands",
+        "time": 1798572093938,
+        "updated": 1798574510040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u98q",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u98q.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u98q",
+        "ids": ",us7000u98q,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 37,
+        "dmin": 4.355,
+        "rms": 0.86,
+        "gap": 109,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - south of the Fiji Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -179.0639,
+          -24.9924,
+          424.851
+        ]
+      },
+      "id": "us7000u98q"
     },
     {
       "type": "Feature",
@@ -655,17 +695,17 @@
         "mag": 3.1,
         "place": "9 km WSW of Hermosa Beach, CA",
         "time": 1798536663230,
-        "updated": 1798572504162,
+        "updated": 1798576367292,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381831",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41381831.geojson",
-        "felt": 244,
+        "felt": 245,
         "cdi": 3.1,
         "mmi": 3.1,
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 223,
+        "sig": 224,
         "net": "ci",
         "code": "41381831",
         "ids": ",ci41381831,us7000u96p,",
@@ -933,9 +973,9 @@
       "type": "Feature",
       "properties": {
         "mag": 3.9,
-        "place": "37 km ESE of Panguipulli, Chile",
-        "time": 1798528862068,
-        "updated": 1798563060987,
+        "place": "36 km SE of Panguipulli, Chile",
+        "time": 1798528862237,
+        "updated": 1798574607040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95t",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u95t.geojson",
@@ -952,18 +992,18 @@
         "sources": ",us,",
         "types": ",dyfi,origin,phase-data,",
         "nst": 14,
-        "dmin": 0.352,
+        "dmin": 0.343,
         "rms": 0.76,
-        "gap": 82,
+        "gap": 85,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 3.9 - 37 km ESE of Panguipulli, Chile"
+        "title": "M 3.9 - 36 km SE of Panguipulli, Chile"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -71.9652,
-          -39.826,
+          -71.9867,
+          -39.8344,
           10
         ]
       },
@@ -1291,11 +1331,11 @@
     }
   ],
   "bbox": [
-    -178.391,
-    -39.826,
+    -179.0639,
+    -39.8344,
     0.3,
     177.081,
     65.501,
-    198.71
+    424.851
   ]
 }
