@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798700401000,
+    "generated": 1798704001000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
     "title": "USGS Magnitude 2.5+ Earthquakes, Past Day",
     "status": 200,
     "api": "2.8.2",
-    "count": 73
+    "count": 79
   },
   "features": [
     {
@@ -15,12 +15,12 @@
         "mag": 4.7,
         "place": "23 km ESE of Flor de Cacao, Mexico",
         "time": 1798699459787,
-        "updated": 1798700373040,
+        "updated": 1798701043944,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9k0.geojson",
-        "felt": null,
-        "cdi": null,
+        "felt": 1,
+        "cdi": 2.2,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
@@ -30,7 +30,7 @@
         "code": "7000u9k0",
         "ids": ",us7000u9k0,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
+        "types": ",dyfi,origin,phase-data,",
         "nst": 46,
         "dmin": 1.826,
         "rms": 0.58,
@@ -132,10 +132,90 @@
     {
       "type": "Feature",
       "properties": {
+        "mag": 2.9,
+        "place": "74 km SSW of Adak, Alaska",
+        "time": 1798696007340,
+        "updated": 1798702198485,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwtnop",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwtnop.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 129,
+        "net": "ak",
+        "code": "a2026zwtnop",
+        "ids": ",aka2026zwtnop,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 12,
+        "dmin": 0.5,
+        "rms": 0.3,
+        "gap": 277,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.9 - 74 km SSW of Adak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.024,
+          51.247,
+          27.8
+        ]
+      },
+      "id": "aka2026zwtnop"
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "mag": 2.5,
-        "place": "74 km E of Port Alsworth, Alaska",
-        "time": 1798694872973,
-        "updated": 1798695102452,
+        "place": "37 km NNW of Paxson, Alaska",
+        "time": 1798695753887,
+        "updated": 1798702133665,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwtjxe",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwtjxe.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 96,
+        "net": "ak",
+        "code": "a2026zwtjxe",
+        "ids": ",aka2026zwtjxe,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 34,
+        "dmin": 0,
+        "rms": 0.8,
+        "gap": 43,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.5 - 37 km NNW of Paxson, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -145.848,
+          63.406,
+          1.7
+        ]
+      },
+      "id": "aka2026zwtjxe"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.6,
+        "place": "73 km ENE of Port Alsworth, Alaska",
+        "time": 1798694872978,
+        "updated": 1798702035492,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwsxek",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwsxek.geojson",
@@ -143,28 +223,28 @@
         "cdi": null,
         "mmi": null,
         "alert": null,
-        "status": "automatic",
+        "status": "reviewed",
         "tsunami": 0,
-        "sig": 96,
+        "sig": 104,
         "net": "ak",
         "code": "a2026zwsxek",
         "ids": ",aka2026zwsxek,",
         "sources": ",ak,",
         "types": ",origin,phase-data,",
-        "nst": 41,
+        "nst": 44,
         "dmin": 0.1,
         "rms": 0.7,
-        "gap": 173,
+        "gap": 110,
         "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.5 - 74 km E of Port Alsworth, Alaska"
+        "title": "M 2.6 - 73 km ENE of Port Alsworth, Alaska"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -152.994,
-          60.338,
-          150.9
+          -153.013,
+          60.341,
+          149.7
         ]
       },
       "id": "aka2026zwsxek"
@@ -212,20 +292,60 @@
     {
       "type": "Feature",
       "properties": {
+        "mag": 2.6,
+        "place": "55 km ENE of Pedro Bay, Alaska",
+        "time": 1798691996735,
+        "updated": 1798701589106,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwrhra",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwrhra.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 104,
+        "net": "ak",
+        "code": "a2026zwrhra",
+        "ids": ",aka2026zwrhra,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 26,
+        "dmin": 0.1,
+        "rms": 0.5,
+        "gap": 190,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.6 - 55 km ENE of Pedro Bay, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.227,
+          60.01,
+          140.2
+        ]
+      },
+      "id": "aka2026zwrhra"
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "mag": 3.16,
         "place": "10 km WSW of Manhattan Beach, CA",
         "time": 1798691437050,
-        "updated": 1798699693320,
+        "updated": 1798703377664,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41382367",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41382367.geojson",
-        "felt": 265,
+        "felt": 274,
         "cdi": 3.1,
         "mmi": 3.023,
         "alert": null,
         "status": "automatic",
         "tsunami": 0,
-        "sig": 236,
+        "sig": 239,
         "net": "ci",
         "code": "41382367",
         "ids": ",ci41382367,",
@@ -248,6 +368,46 @@
         ]
       },
       "id": "ci41382367"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.6,
+        "place": "26 km SSW of Nanwalek, Alaska",
+        "time": 1798690102806,
+        "updated": 1798701331440,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwqgfh",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwqgfh.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 104,
+        "net": "ak",
+        "code": "a2026zwqgfh",
+        "ids": ",aka2026zwqgfh,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 20,
+        "dmin": 0.6,
+        "rms": 0.4,
+        "gap": 146,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.6 - 26 km SSW of Nanwalek, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.025,
+          59.126,
+          58.8
+        ]
+      },
+      "id": "aka2026zwqgfh"
     },
     {
       "type": "Feature",
@@ -288,6 +448,46 @@
         ]
       },
       "id": "pr71542618"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.6,
+        "place": "38 km SSE of Funny River, Alaska",
+        "time": 1798686025413,
+        "updated": 1798700946435,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwnzhu",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwnzhu.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 104,
+        "net": "ak",
+        "code": "a2026zwnzhu",
+        "ids": ",aka2026zwnzhu,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 38,
+        "dmin": 0.3,
+        "rms": 0.6,
+        "gap": 98,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.6 - 38 km SSE of Funny River, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.443,
+          60.197,
+          55.4
+        ]
+      },
+      "id": "aka2026zwnzhu"
     },
     {
       "type": "Feature",
@@ -335,11 +535,11 @@
         "mag": 6,
         "place": "144 km S of Boyolangu, Indonesia",
         "time": 1798683420127,
-        "updated": 1798699588926,
+        "updated": 1798701565624,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9hv.geojson",
-        "felt": 48,
+        "felt": 49,
         "cdi": 4.6,
         "mmi": 0,
         "alert": "green",
@@ -888,6 +1088,46 @@
         ]
       },
       "id": "us7000u9gt"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 3.3,
+        "place": "107 km SE of Akutan, Alaska",
+        "time": 1798667894183,
+        "updated": 1798702482244,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwdwzu",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zwdwzu.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 168,
+        "net": "ak",
+        "code": "a2026zwdwzu",
+        "ids": ",aka2026zwdwzu,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 40,
+        "dmin": 0.9,
+        "rms": 0.7,
+        "gap": 211,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 3.3 - 107 km SE of Akutan, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -164.539,
+          53.504,
+          23.4
+        ]
+      },
+      "id": "aka2026zwdwzu"
     },
     {
       "type": "Feature",
@@ -1535,17 +1775,17 @@
         "mag": 3.14,
         "place": "4 km N of Ridgely, Tennessee",
         "time": 1798653656710,
-        "updated": 1798699305943,
+        "updated": 1798702118418,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629806",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nm60629806.geojson",
-        "felt": 48,
+        "felt": 49,
         "cdi": 3.9,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 170,
+        "sig": 171,
         "net": "nm",
         "code": "60629806",
         "ids": ",nm60629806,us7000u9e6,",
@@ -2295,11 +2535,11 @@
         "mag": 6,
         "place": "50 km WNW of San Antonio de los Cobres, Argentina",
         "time": 1798636121538,
-        "updated": 1798657162239,
+        "updated": 1798702012067,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9d2.geojson",
-        "felt": 5,
+        "felt": 6,
         "cdi": 2.7,
         "mmi": 3.863,
         "alert": "green",
@@ -2935,7 +3175,7 @@
     -32.3645,
     1.4,
     179.9676,
-    62.464,
+    63.406,
     626.047
   ]
 }
